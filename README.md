@@ -1,10 +1,5 @@
 # TikTok Content Analytics — A/B Testing & Engagement Optimization
 
-![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
-![pandas](https://img.shields.io/badge/pandas-2.0-lightblue?logo=pandas)
-![scipy](https://img.shields.io/badge/scipy-stats-green)
-![Status](https://img.shields.io/badge/status-complete-brightgreen)
-
 ## Overview
 
 This project applies **statistical hypothesis testing** to identify what drives engagement on TikTok. Using a dataset of 1,200 videos (2018–2022), I explore three questions relevant to content strategy and influencer marketing:
@@ -145,9 +140,7 @@ jupyter notebook notebook/tiktok_ab_test.ipynb
 ## Author
 
 **Rodrigo Bravo**  
-Data Analyst | Kamakura, Japan  
-[LinkedIn](https://www.linkedin.com/in/ACoAAC3IHVMBjRt8oyj85i8ywoVNVOx1klLM8_s)
+Data Analyst | Japan  
 
----
 
-*This project is part of my data analytics portfolio. Feedback welcome!*
+Feedback please!*
